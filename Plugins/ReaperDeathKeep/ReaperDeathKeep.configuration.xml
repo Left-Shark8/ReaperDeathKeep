@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReaperDeathKeepConfiguration xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ChatPrefix>[DeathKeep]</ChatPrefix>
+  <KeepPrimary>true</KeepPrimary>
+  <KeepSecondary>true</KeepSecondary>
+  <RestoreDelaySeconds>1.5</RestoreDelaySeconds>
+  <NotifyPlayer>true</NotifyPlayer>
+</ReaperDeathKeepConfiguration>
